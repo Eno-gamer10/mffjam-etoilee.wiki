@@ -30,5 +30,4 @@ La planète **Sombre** :
 La planète **Utopique** :  
 ![](https://i.ibb.co/PZMG7v3/utopian-star-wand.png)
 
-### **4.** PS
-Désolé pour les textures pas belles mais je ne suis pas graphistes x)
+**PS** : Désolé pour les textures pas belles mais je ne suis pas graphistes x)

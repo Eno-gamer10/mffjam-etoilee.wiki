@@ -15,7 +15,7 @@ Pour chevaucher une étoile, vous aurez besoin du **Contrôleur d'Étoile** :
 Vous devez juste faire un click droit avec cette Item pour la chevaucher.
 
 ## **3.** Voyages entre planètes
-Pour voyager sur les différentes planètes vous allez avoir besoin de la *Baguette Étoilée* de la planète en question, craftable avec les différents  ingrédients présents dessus.
+Pour voyager sur les différentes planètes vous allez avoir besoin de la *Baguette Étoilée* de la planète en question, craftable avec les différents  ingrédients présents dessus. Après avoir fais click droit sur votre étoile avec, la baguette sera activée et vous pourrez vous téléporter sur la planète avec et choisir le point d'apparition avec un shift-click-droit. Pour aller sur la planète suivante, vous devez aller en couche 255 sur le dos d'une étoile.
 
 Voici les différentes baguettes déjà présentes :  
 **Overworld** :  
